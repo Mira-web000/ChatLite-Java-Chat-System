@@ -1,0 +1,116 @@
+[14:54:23] INFO: Server started on TCP:5000
+[14:55:01] AUTH: Incoming connection from 127.0.0.1
+[14:55:01] AUTH: User 'mira' logged in from 127.0.0.1
+[14:55:01] INFO: User connected: mira from 127.0.0.1
+[14:56:35] AUTH: Incoming connection from 127.0.0.1
+[14:56:35] AUTH: User 'zain' logged in from 127.0.0.1
+[14:56:35] INFO: User connected: zain from 127.0.0.1
+[15:08:03] SEND: Msg@Java from mira → bshhshJs
+[15:08:20] SEND: PM from zain → mira: hhMmnkkkk
+[15:08:20] INFO: PM: zain → mira: hhMmnkkkk
+[15:10:28] SEND: Msg@Java from zain → hdhhdhdhdh
+[15:13:25] INFO: User 'zain' disconnected.
+[15:13:25] INFO: User disconnected: zain
+[15:13:25] INFO: Kicked user: zain
+[17:09:50] INFO: Server started on TCP:5000
+[17:10:04] INFO: Created user account: jana
+[17:10:10] INFO: Deleted user: mohammad
+[17:10:16] AUTH: Incoming connection from 10.86.232.25
+[17:10:25] AUTH: Incoming connection from 10.86.232.25
+[17:10:25] AUTH: User 'zain' logged in from 10.86.232.25
+[17:10:25] INFO: User connected: zain from 10.86.232.25
+[17:10:25] INFO: Password reset for user: jana
+[17:10:54] AUTH: Incoming connection from 127.0.0.1
+[17:11:00] AUTH: Incoming connection from 127.0.0.1
+[17:11:00] AUTH: User 'mira' logged in from 127.0.0.1
+[17:11:00] INFO: User connected: mira from 127.0.0.1
+[17:12:04] SEND: Msg@General from mira → hello everyone
+[17:12:11] SEND: Msg@General from zain → hello mira
+[17:12:27] SEND: Msg@General from zain → and everyone
+[17:12:53] SEND: PM from mira → zain: how are you zain
+[17:12:53] INFO: PM: mira → zain: how are you zain
+[17:13:29] SEND: PM from zain → mira: i am fine and you
+[17:13:29] INFO: PM: zain → mira: i am fine and you
+[17:13:55] SEND: Msg@Java from mira → hello everyone in java room
+[17:14:05] SEND: Msg@Java from mira → welcome
+[17:14:37] SEND: Msg@Java from mira → go
+[17:16:22] INFO: User 'zain' disconnected.
+[17:16:22] INFO: User disconnected: zain
+[17:16:22] INFO: Kicked user: zain
+[17:16:54] INFO: Settings applied — MaxMsg: 64 KB
+[17:16:57] INFO: Settings applied — MaxMsg: 64 KB
+[17:17:00] INFO: Settings applied — MaxMsg: 64 KB
+[17:17:02] INFO: Settings applied — MaxMsg: 64 KB
+[17:17:02] INFO: Settings applied — MaxMsg: 64 KB
+[17:17:03] INFO: Settings applied — MaxMsg: 64 KB
+[17:17:06] INFO: Settings applied — MaxMsg: 64 KB
+[17:17:08] INFO: Settings applied — MaxMsg: 64 KB
+[19:58:56] INFO: Server started on TCP:5000
+[19:59:15] INFO: Deleted user: jana
+[19:59:32] INFO: Created user account: majde
+[20:00:00] AUTH: Incoming connection from 127.0.0.1
+[20:00:10] AUTH: Incoming connection from 127.0.0.1
+[20:00:10] AUTH: User 'mira' logged in from 127.0.0.1
+[20:00:10] INFO: User connected: mira from 127.0.0.1
+[20:00:36] INFO: Password reset for user: majde
+[20:01:05] AUTH: Incoming connection from 127.0.0.1
+[20:01:05] AUTH: User 'zain' logged in from 127.0.0.1
+[20:01:05] INFO: User connected: zain from 127.0.0.1
+[20:01:24] SEND: Msg@General from mira → hi
+[20:01:46] SEND: Msg@General from zain → hello
+[20:02:09] SEND: PM from zain → mira: hi mira
+[20:02:09] INFO: PM: zain → mira: hi mira
+[20:02:35] SEND: PM from mira → zain: hi zain
+[20:02:35] INFO: PM: mira → zain: hi zain
+[20:03:42] INFO: User 'zain' disconnected.
+[20:03:42] INFO: User disconnected: zain
+[20:03:42] INFO: Kicked user: zain
+[20:04:01] INFO: Broadcast: start.
+[20:04:01] BROADCAST: start.
+[20:04:41] INFO: User 'mira' disconnected.
+[20:04:41] INFO: User disconnected: mira
+[21:07:10] INFO: Deleted user: majde
+[22:54:41] INFO: Server started on TCP:5000
+[22:55:04] AUTH: Incoming connection from 127.0.0.1
+[22:55:04] AUTH: User 'mira' logged in from 127.0.0.1
+[22:55:04] INFO: User connected: mira from 127.0.0.1
+[22:55:40] INFO: User 'mira' disconnected.
+[22:55:40] INFO: User disconnected: mira
+[23:00:40] INFO: Server started on TCP:5000
+[23:01:04] AUTH: Incoming connection from 127.0.0.1
+[23:01:04] AUTH: User 'zain' logged in from 127.0.0.1
+[23:01:04] INFO: User connected: zain from 127.0.0.1
+[23:01:12] INFO: Status changed for zain → BUSY
+[23:01:12] INFO: Status changed: zain → BUSY
+[23:01:18] INFO: Status changed for zain → AWAY
+[23:01:18] INFO: Status changed: zain → AWAY
+[23:15:58] INFO: Server started on TCP:5000
+[23:16:19] AUTH: Incoming connection from 127.0.0.1
+[23:16:19] AUTH: User 'zain' logged in from 127.0.0.1
+[23:16:19] INFO: User connected: zain from 127.0.0.1
+[23:16:49] AUTH: Incoming connection from 127.0.0.1
+[23:16:49] AUTH: User 'mira' logged in from 127.0.0.1
+[23:16:49] INFO: User connected: mira from 127.0.0.1
+[23:16:55] INFO: Status changed for zain → BUSY
+[23:16:55] INFO: Status changed: zain → BUSY
+[23:17:03] INFO: Status changed for mira → AWAY
+[23:17:03] INFO: Status changed: mira → AWAY
+[23:17:41] INFO: User 'mira' disconnected.
+[23:17:41] INFO: User disconnected: mira
+[23:17:42] INFO: User 'zain' disconnected.
+[23:17:42] INFO: User disconnected: zain
+[23:49:20] INFO: Server started on TCP:5000
+[23:49:42] AUTH: Incoming connection from 127.0.0.1
+[23:49:42] AUTH: User 'mira' logged in from 127.0.0.1
+[23:49:42] INFO: User connected: mira from 127.0.0.1
+[23:49:46] INFO: Status changed for mira → BUSY
+[23:49:46] INFO: Status changed: mira → BUSY
+[23:50:13] AUTH: Incoming connection from 127.0.0.1
+[23:50:13] AUTH: User 'zain' logged in from 127.0.0.1
+[23:50:13] INFO: User connected: zain from 127.0.0.1
+[23:50:31] INFO: Status changed for zain → AWAY
+[23:50:31] INFO: Status changed: zain → AWAY
+[23:50:37] INFO: User 'mira' disconnected.
+[23:50:37] INFO: User disconnected: mira
+[23:50:38] INFO: User 'zain' disconnected.
+[23:50:38] INFO: User disconnected: zain

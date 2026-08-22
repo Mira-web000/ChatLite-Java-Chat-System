@@ -1,0 +1,5 @@
+# ChatLite user accounts — DO NOT EDIT MANUALLY
+# Format: username:sha256_password_hash
+mira:1a09807a0e6928a66d91025ed5fccd713c9edb101e72a1bbcb8a01cd9a53cb51
+zain:5d85be4cc5af40a7cf2c4f0818d92689c185fdea6566745ef26305d80413f483
+student1:bd94dcda26fccb4e68d6a31f9b5aac0b571ae266d822620e901ef7ebe3a11d4f
